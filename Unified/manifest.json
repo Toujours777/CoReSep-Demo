@@ -1,0 +1,893 @@
+{
+  "group": "Unified",
+  "samples": [
+    {
+      "rank": 1,
+      "mix": "4970-29095-0037_4446-2273-0008",
+      "mix_stem": "01_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "01_s1_clean",
+            "text": "but that wise and placid woman understood the sweet rebel a great deal better than ruth understood herself"
+          },
+          "enroll": "01_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "but that wise and placid woman understood the sweet rebel a great deal better than ruth understood herself",
+              "stem": "01_CoReSep_TSE_s1"
+            },
+            {
+              "method": "UniSE",
+              "task": "TSE",
+              "dwer": 1.2222222222222223,
+              "text": "i managed to say something madam non air and her stamp is helping losses straight now and air then tidy stentor because michael",
+              "stem": "01_UniSE_TSE_s1"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "TSE",
+              "dwer": 1.5555555555555556,
+              "text": "may the sight of the eyes of the ignorant and her step this old rebel is sesterce be open there than when it is time to stay worse than all that",
+              "stem": "01_LLaSE-G1_TSE_s1"
+            },
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "but that wise and placid woman understood the sweet rebel a great deal better than ruth understood herself",
+              "stem": "01_CoReSep_SS_s1"
+            },
+            {
+              "method": "UniSE",
+              "task": "SS",
+              "dwer": 1.5,
+              "text": "josiah eliza did the mass of the year under his fence holding her nose so straight now and then that when tibbs said what cuts michael said",
+              "stem": "01_UniSE_SS_s1"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "SS",
+              "dwer": 1.8888888888888888,
+              "text": "okay they should just say the other guy said you were there i understand this holy gravel of the street how better than when the tide of the street of the jerks is the light go",
+              "stem": "01_LLaSE-G1_SS_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "01_s2_clean",
+            "text": "i have managed to save something every year and that with helping my 3 sisters now and then and tidying poor cousin mike over"
+          },
+          "enroll": "01_s2_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.041666666666666664,
+              "text": "i have managed to save something every year and that was helping my 3 sisters now and then and tidying poor cousin mike over",
+              "stem": "01_CoReSep_TSE_s2"
+            },
+            {
+              "method": "UniSE",
+              "task": "TSE",
+              "dwer": 1.0,
+              "text": "and its giant and high vinegar understood the skipe rebels a great deal better than men times did of ourselves",
+              "stem": "01_UniSE_TSE_s2"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "TSE",
+              "dwer": 1.0,
+              "text": "the thin wise and chiseled young man of the house of raptures had a great deal better than her school herself",
+              "stem": "01_LLaSE-G1_TSE_s2"
+            },
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.041666666666666664,
+              "text": "i have managed to save something every year and that was helping my 3 sisters now and then and tidying poor cousin mike over",
+              "stem": "01_CoReSep_SS_s2"
+            },
+            {
+              "method": "UniSE",
+              "task": "SS",
+              "dwer": 0.7916666666666666,
+              "text": "i have managed to save some like mebbe muir under strap town rebels a drayt deal better than mintidy did cos it might go",
+              "stem": "01_UniSE_SS_s2"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "SS",
+              "dwer": 0.9583333333333334,
+              "text": "and it is just like suddenly in a street there and that is hoping to be fisted now and then when the tide or cuffs like go back",
+              "stem": "01_LLaSE-G1_SS_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "mix": "5683-32866-0004_237-134500-0021",
+      "mix_stem": "02_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "02_s1_clean",
+            "text": "by this time lord chelford and wylder returned and disgusted rather"
+          },
+          "enroll": "02_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "by this time lord chelford and wylder returned and disgusted rather",
+              "stem": "02_CoReSep_TSE_s1"
+            },
+            {
+              "method": "UniSE",
+              "task": "TSE",
+              "dwer": 1.0,
+              "text": "i this ties blatchelbert a raw see ter dipske adem to skusselbrod",
+              "stem": "02_UniSE_TSE_s1"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "TSE",
+              "dwer": 1.3636363636363635,
+              "text": "at this time some lash hook fell on the old deer and put a head up to scuttering",
+              "stem": "02_LLaSE-G1_TSE_s1"
+            },
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "by this time lord chelford and wylder returned and disgusted rather",
+              "stem": "02_CoReSep_SS_s1"
+            },
+            {
+              "method": "UniSE",
+              "task": "SS",
+              "dwer": 1.2727272727272727,
+              "text": "why this feathers a latch halbert a lal seen though he would up scanned em disgusted rather",
+              "stem": "02_UniSE_SS_s1"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "SS",
+              "dwer": 1.5454545454545454,
+              "text": "no sign what you told me you will be tough to do a discussion for my girl",
+              "stem": "02_LLaSE-G1_SS_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "02_s2_clean",
+            "text": "0 ever so much only he seems kind of staid and schoolteachery"
+          },
+          "enroll": "02_s2_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "0 ever so much only he seems kind of staid and schoolteachery",
+              "stem": "02_CoReSep_TSE_s2"
+            },
+            {
+              "method": "UniSE",
+              "task": "TSE",
+              "dwer": 1.0833333333333333,
+              "text": "why this tathers a lash halbert only he seem kind of stale do not you scuss right",
+              "stem": "02_UniSE_TSE_s2"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "TSE",
+              "dwer": 1.0833333333333333,
+              "text": "0 yes that is all that well maisie ruff turned upstairs to poor gautran",
+              "stem": "02_LLaSE-G1_TSE_s2"
+            },
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "0 ever so much only he seems kind of staid and schoolteachery",
+              "stem": "02_CoReSep_SS_s2"
+            },
+            {
+              "method": "UniSE",
+              "task": "SS",
+              "dwer": 1.0,
+              "text": "bao feathers 0 lyah bao nee singh and a swole kestry",
+              "stem": "02_UniSE_SS_s2"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "SS",
+              "dwer": 1.6666666666666667,
+              "text": "i was fired at a latch upward of what you see in our feathered fang at a single gusty waggle",
+              "stem": "02_LLaSE-G1_SS_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "mix": "5683-32865-0015_4970-29095-0016",
+      "mix_stem": "03_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "03_s1_clean",
+            "text": "i had a horrid dream about him last night that"
+          },
+          "enroll": "03_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "i had a horrid dream about him last night that",
+              "stem": "03_CoReSep_TSE_s1"
+            },
+            {
+              "method": "UniSE",
+              "task": "TSE",
+              "dwer": 1.1,
+              "text": "i haur sat treaty school mys maen f face i ke not",
+              "stem": "03_UniSE_TSE_s1"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "TSE",
+              "dwer": 0.8,
+              "text": "by half over that tree upstairs last monday that",
+              "stem": "03_LLaSE-G1_TSE_s1"
+            },
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "i had a horrid dream about him last night that",
+              "stem": "03_CoReSep_SS_s1"
+            },
+            {
+              "method": "UniSE",
+              "task": "SS",
+              "dwer": 1.1,
+              "text": "i have sat tritin still mas my eve baith i can not",
+              "stem": "03_UniSE_SS_s1"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "SS",
+              "dwer": 1.1,
+              "text": "only i am very cheap about him last mile it is a big subject",
+              "stem": "03_LLaSE-G1_SS_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "03_s2_clean",
+            "text": "ruth sat quite still for a time with face intent"
+          },
+          "enroll": "03_s2_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "ruth sat quite still for a time with face intent",
+              "stem": "03_CoReSep_TSE_s2"
+            },
+            {
+              "method": "UniSE",
+              "task": "TSE",
+              "dwer": 0.8,
+              "text": "sat trite still my retief base and hint",
+              "stem": "03_UniSE_TSE_s2"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "TSE",
+              "dwer": 1.1,
+              "text": "a poor act child is still ware nigh him bathe that head",
+              "stem": "03_LLaSE-G1_TSE_s2"
+            },
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "ruth sat quite still for a time with face intent",
+              "stem": "03_CoReSep_SS_s2"
+            },
+            {
+              "method": "UniSE",
+              "task": "SS",
+              "dwer": 1.0,
+              "text": "and about your myra tice that",
+              "stem": "03_UniSE_SS_s2"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "SS",
+              "dwer": 0.9,
+              "text": "i sat quiet and still in my dream space of 10",
+              "stem": "03_LLaSE-G1_SS_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "mix": "2961-961-0020_4446-2275-0012",
+      "mix_stem": "04_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "04_s1_clean",
+            "text": "this is the explanation of the shallows which are found in that part of the atlantic ocean"
+          },
+          "enroll": "04_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "this is the explanation of the shallows which are found in that part of the atlantic ocean",
+              "stem": "04_CoReSep_TSE_s1"
+            },
+            {
+              "method": "UniSE",
+              "task": "TSE",
+              "dwer": 1.0588235294117647,
+              "text": "she was easy at the least and up shelved and her fowls are borne our catapult to the leash",
+              "stem": "04_UniSE_TSE_s1"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "TSE",
+              "dwer": 0.9411764705882353,
+              "text": "dis is that gitleman is bee shallow experience what i do anyway illustrated lynde",
+              "stem": "04_LLaSE-G1_TSE_s1"
+            },
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "this is the explanation of the shallows which are found in that part of the atlantic ocean",
+              "stem": "04_CoReSep_SS_s1"
+            },
+            {
+              "method": "UniSE",
+              "task": "SS",
+              "dwer": 1.1176470588235294,
+              "text": "dick and zeke is shoulders should be a callous and church foul ash go a laid cat of toys soosh",
+              "stem": "04_UniSE_SS_s1"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "SS",
+              "dwer": 0.8823529411764706,
+              "text": "she missed the official leash of the yellow extractor from our spabulum arcadian woman at leash",
+              "stem": "04_LLaSE-G1_SS_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "04_s2_clean",
+            "text": "she looked at his heavy shoulders and big determined head thrust forward like a catapult in leash"
+          },
+          "enroll": "04_s2_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "she looked at his heavy shoulders and big determined head thrust forward like a catapult in leash",
+              "stem": "04_CoReSep_TSE_s2"
+            },
+            {
+              "method": "UniSE",
+              "task": "TSE",
+              "dwer": 0.8823529411764706,
+              "text": "she was izzy ishoely is vague turboped or foulest fuel nor catapult at the leash",
+              "stem": "04_UniSE_TSE_s2"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "TSE",
+              "dwer": 1.0,
+              "text": "she lived as she should a child she talked a pair of mouths when she was catapulted in english",
+              "stem": "04_LLaSE-G1_TSE_s2"
+            },
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "she looked at his heavy shoulders and big determined head thrust forward like a catapult in leash",
+              "stem": "04_CoReSep_SS_s2"
+            },
+            {
+              "method": "UniSE",
+              "task": "SS",
+              "dwer": 0.8823529411764706,
+              "text": "she was as the echelons from where charlotte had her faust forth or catapulted the leash",
+              "stem": "04_UniSE_SS_s2"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "SS",
+              "dwer": 0.9411764705882353,
+              "text": "then nabbed me lynch turned head and groomed them",
+              "stem": "04_LLaSE-G1_SS_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "mix": "237-126133-0007_5683-32865-0004",
+      "mix_stem": "05_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "05_s1_clean",
+            "text": "but polly could not speak and if jasper had not caught her just in time she would have tumbled over backward from the stool"
+          },
+          "enroll": "05_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "but polly could not speak and if jasper had not caught her just in time she would have tumbled over backward from the stool",
+              "stem": "05_CoReSep_TSE_s1"
+            },
+            {
+              "method": "UniSE",
+              "task": "TSE",
+              "dwer": 0.9583333333333334,
+              "text": "but ever a bully could not sping and miss brandon er had ob de berry gusten ter a knife she vould a plum ob elder batter vould a still",
+              "stem": "05_UniSE_TSE_s1"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "TSE",
+              "dwer": 0.8333333333333334,
+              "text": "but abner lullet shook his beard and as chatty murchison bluffed just as swimming she would have meed with all the wine where the vile",
+              "stem": "05_LLaSE-G1_TSE_s1"
+            },
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "but polly could not speak and if jasper had not caught her just in time she would have tumbled over backward from the stool",
+              "stem": "05_CoReSep_SS_s1"
+            },
+            {
+              "method": "UniSE",
+              "task": "SS",
+              "dwer": 0.9166666666666666,
+              "text": "what a haul he could not spit must gansper had of tottery gus this thief what swibbled all the baper from must jewel",
+              "stem": "05_UniSE_SS_s1"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "SS",
+              "dwer": 1.0416666666666667,
+              "text": "lolly twittered the head and his grave for a haggard part of the gushing of the land with a tremble though the barricade was a sail",
+              "stem": "05_LLaSE-G1_SS_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "05_s2_clean",
+            "text": "whatever lord chelford said miss brandon received it very graciously and even with a momentary smile"
+          },
+          "enroll": "05_s2_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "whatever lord chelford said miss brandon received it very graciously and even with a momentary smile",
+              "stem": "05_CoReSep_TSE_s2"
+            },
+            {
+              "method": "UniSE",
+              "task": "TSE",
+              "dwer": 0.6875,
+              "text": "whatever lord shelfer declared and as crandon received it very gracious woe with a plum with a demoniacal smile",
+              "stem": "05_UniSE_TSE_s2"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "TSE",
+              "dwer": 1.6875,
+              "text": "lay up a little late when he was gay and as stranded or had him taught very graciously my impudent trouble bill or bad to ring up a sail",
+              "stem": "05_LLaSE-G1_TSE_s2"
+            },
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "whatever lord chelford said miss brandon received it very graciously and even with a momentary smile",
+              "stem": "05_CoReSep_SS_s2"
+            },
+            {
+              "method": "UniSE",
+              "task": "SS",
+              "dwer": 0.9375,
+              "text": "but ever lord chilperic said and his grace perceived it very graciously would have purloined at the morinatory is sastelth",
+              "stem": "05_UniSE_SS_s2"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "SS",
+              "dwer": 1.0625,
+              "text": "whatever the witch uttered was said and as tranton received it very justice what lamp he would have given with a banter a smile broke",
+              "stem": "05_LLaSE-G1_SS_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "mix": "7176-92135-0031_8224-274384-0002",
+      "mix_stem": "06_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "06_s1_clean",
+            "text": "and there you are you will of course appreciate that the unfinished sentences not only save time but also make the maneuvering very much more natural"
+          },
+          "enroll": "06_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "and there you are you will of course appreciate that the unfinished sentences not only save time but also make the maneuvering very much more natural",
+              "stem": "06_CoReSep_TSE_s1"
+            },
+            {
+              "method": "UniSE",
+              "task": "TSE",
+              "dwer": 0.6923076923076923,
+              "text": "and hoary you i an although of course appreciate of the unbintedness of this not only say fine but also make him a lonely fairy michael in the drapples",
+              "stem": "06_UniSE_TSE_s1"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "TSE",
+              "dwer": 0.6153846153846154,
+              "text": "and we may even though of course i appreciate that the unfinished synthesis not only stays shrined but also makes the wooden ring very meaningful and natural they do",
+              "stem": "06_LLaSE-G1_TSE_s1"
+            },
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "and there you are you will of course appreciate that the unfinished sentences not only save time but also make the maneuvering very much more natural",
+              "stem": "06_CoReSep_SS_s1"
+            },
+            {
+              "method": "UniSE",
+              "task": "SS",
+              "dwer": 0.6923076923076923,
+              "text": "and bray you wire will of holes appreciate of the unpitched censiter is not only safe climb it club also make him a nourrate fairy beloved dragon",
+              "stem": "06_UniSE_SS_s1"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "SS",
+              "dwer": 0.5,
+              "text": "this is very reasonable he will of course appreciate that the unfinished sentences not only stay assured but also make them unnerving appearing unborn and contradictory",
+              "stem": "06_LLaSE-G1_SS_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "06_s2_clean",
+            "text": "they informed the english parliament of this unexpected incident and assured them that they had entered into no private treaty with the king"
+          },
+          "enroll": "06_s2_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.043478260869565216,
+              "text": "they informed the english parliament of this unexpected feat and assured them that they had entered into no private treaty with the king",
+              "stem": "06_CoReSep_TSE_s2"
+            },
+            {
+              "method": "UniSE",
+              "task": "TSE",
+              "dwer": 1.0869565217391304,
+              "text": "and by fung he will tarman hed his thunnecks that she kiss and it sure ven i hed not goin to know a clit stoopid tween",
+              "stem": "06_UniSE_TSE_s2"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "TSE",
+              "dwer": 1.608695652173913,
+              "text": "i hear a form with me though with a one son of a fish i have been smirched at em he said i am sure i did not that make it into a middle of my 5 natural aims",
+              "stem": "06_LLaSE-G1_TSE_s2"
+            },
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "they informed the english parliament of this unexpected incident and assured them that they had entered into no private treaty with the king",
+              "stem": "06_CoReSep_SS_s2"
+            },
+            {
+              "method": "UniSE",
+              "task": "SS",
+              "dwer": 1.0434782608695652,
+              "text": "me inform this dean with your fanomin me wit with a chut and a chirpin as i had introduced the mo fights feek stack stings",
+              "stem": "06_UniSE_SS_s2"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "SS",
+              "dwer": 1.2173913043478262,
+              "text": "we are fond of being jovial and one who missed the little thing against and be sure i am the main gentleman who knows why i have lived naturally",
+              "stem": "06_LLaSE-G1_SS_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "mix": "61-70970-0036_1089-134686-0016",
+      "mix_stem": "07_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "07_s1_clean",
+            "text": "robin fitzooth saw that his doubts of warrenton had been unfair"
+          },
+          "enroll": "07_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "robin fitzooth saw that his doubts of warrenton had been unfair",
+              "stem": "07_CoReSep_TSE_s1"
+            },
+            {
+              "method": "UniSE",
+              "task": "TSE",
+              "dwer": 1.0909090909090908,
+              "text": "then he could as sooth saul is palsy cast of his antinous and unfair",
+              "stem": "07_UniSE_TSE_s1"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "TSE",
+              "dwer": 1.1818181818181819,
+              "text": "thou couldst add to the circle of the blessed chasm we bore in illness",
+              "stem": "07_LLaSE-G1_TSE_s1"
+            },
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.09090909090909091,
+              "text": "robin fisooth saw that his doubts of warrenton had been unfair",
+              "stem": "07_CoReSep_SS_s1"
+            },
+            {
+              "method": "UniSE",
+              "task": "SS",
+              "dwer": 0.7272727272727273,
+              "text": "lapin as sooth saw until the cast of his hantin had been unfair",
+              "stem": "07_UniSE_SS_s1"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "SS",
+              "dwer": 1.2727272727272727,
+              "text": "then what would hass you so that was a captive going into a vagrant fair",
+              "stem": "07_LLaSE-G1_SS_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "07_s2_clean",
+            "text": "then you can ask him questions on the catechism dedalus"
+          },
+          "enroll": "07_s2_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "then you can ask him questions on the catechism dedalus",
+              "stem": "07_CoReSep_TSE_s2"
+            },
+            {
+              "method": "UniSE",
+              "task": "TSE",
+              "dwer": 0.8,
+              "text": "then you can as soothe saws as a casavore in tennis",
+              "stem": "07_UniSE_TSE_s2"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "TSE",
+              "dwer": 1.2,
+              "text": "the output peg or 2 hurled towards the cask of his friend natheless",
+              "stem": "07_LLaSE-G1_TSE_s2"
+            },
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "then you can ask him questions on the catechism dedalus",
+              "stem": "07_CoReSep_SS_s2"
+            },
+            {
+              "method": "UniSE",
+              "task": "SS",
+              "dwer": 1.0,
+              "text": "then you can assooth saul is public house of war in other lists",
+              "stem": "07_UniSE_SS_s2"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "SS",
+              "dwer": 0.6,
+              "text": "but only can ask him questions either tactics or dungeons",
+              "stem": "07_LLaSE-G1_SS_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "mix": "672-122797-0032_3570-5696-0005",
+      "mix_stem": "08_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "08_s1_clean",
+            "text": "cried the young ladies and they quickly put out the fire"
+          },
+          "enroll": "08_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "cried the young ladies and they quickly put out the fire",
+              "stem": "08_CoReSep_TSE_s1"
+            },
+            {
+              "method": "UniSE",
+              "task": "TSE",
+              "dwer": 0.8181818181818182,
+              "text": "cry my young ladies una my prick wull put on fry",
+              "stem": "08_UniSE_TSE_s1"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "TSE",
+              "dwer": 0.9090909090909091,
+              "text": "cried the young lady in a sudden apron as we put our foot",
+              "stem": "08_LLaSE-G1_TSE_s1"
+            },
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "cried the young ladies and they quickly put out the fire",
+              "stem": "08_CoReSep_SS_s1"
+            },
+            {
+              "method": "UniSE",
+              "task": "SS",
+              "dwer": 0.36363636363636365,
+              "text": "crying the young ladies they quickly put out",
+              "stem": "08_UniSE_SS_s1"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "SS",
+              "dwer": 1.3636363636363635,
+              "text": "for i am the young lady who s pose you try to break me into a dog",
+              "stem": "08_LLaSE-G1_SS_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "08_s2_clean",
+            "text": "throughout the entire evolution of conspicuous expenditure whether of goods"
+          },
+          "enroll": "08_s2_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.1,
+              "text": "throughout the entire evolution of conspicuous expenditure whether of good",
+              "stem": "08_CoReSep_TSE_s2"
+            },
+            {
+              "method": "UniSE",
+              "task": "TSE",
+              "dwer": 1.3,
+              "text": "were allowed in high leather you shall conspicuously say to us whether a cook",
+              "stem": "08_UniSE_TSE_s2"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "TSE",
+              "dwer": 1.5,
+              "text": "a well did not tire a solution to transmit the tasteful insurance with it off",
+              "stem": "08_LLaSE-G1_TSE_s2"
+            },
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "throughout the entire evolution of conspicuous expenditure whether of goods",
+              "stem": "08_CoReSep_SS_s2"
+            },
+            {
+              "method": "UniSE",
+              "task": "SS",
+              "dwer": 1.3,
+              "text": "who like being tired of the issue is a transaction of the issue with the",
+              "stem": "08_UniSE_SS_s2"
+            },
+            {
+              "method": "LLaSE-G1",
+              "task": "SS",
+              "dwer": 1.0,
+              "text": "pull out the entire eddy leech of perspicuous new signature a drop suit",
+              "stem": "08_LLaSE-G1_SS_s2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

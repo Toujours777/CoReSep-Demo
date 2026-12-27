@@ -1,0 +1,11 @@
+rank	mix	category	task	condition	target	baseline	dWER_ours	dWER_baseline
+1	3575-170457-0007_7127-75946-0002	swap	ss	clean	s1	MossFormer2	0.00	57.89
+2	7127-75947-0018_3575-170457-0035	swap	ss	both	s2	MossFormer2	0.00	62.50
+3	908-157963-0011_8230-279154-0024	swap	tse	clean	s1	MeanFlow-TSE	0.00	46.67
+4	8463-287645-0011_1284-1181-0010	swap	tse	clean	s1	SoloSpeech	0.00	105.88
+5	672-122797-0003_1284-1180-0024	swap	tse	both	s1	MeanFlow-TSE	0.00	54.55
+6	5105-28241-0005_672-122797-0051	leakage	ss	clean	s2	TF-GridNet	0.00	30.00
+7	1284-1180-0015_6829-68771-0023	leakage	ss	both	s1	TF-GridNet	5.88	29.41
+8	4446-2275-0028_3570-5696-0009	leakage	tse	clean	s1	MeanFlow-TSE	9.09	27.27
+9	4446-2275-0026_1580-141084-0048	omission	ss	clean	s2	TF-GridNet	0.00	14.29
+10	8463-294828-0006_8230-279154-0026	omission	tse	both	s1	MeanFlow-TSE	0.00	21.74

@@ -1,0 +1,669 @@
+{
+  "group": "TSE",
+  "samples": [
+    {
+      "rank": 1,
+      "mix": "2961-961-0009_4446-2275-0005",
+      "mix_stem": "01_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "01_s1_clean",
+            "text": "tell us said the other the whole story and where solon"
+          },
+          "enroll": "01_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.09090909090909091,
+              "text": "tell us said the other the whole story and where solomon",
+              "stem": "01_CoReSep_TSE_s1"
+            },
+            {
+              "method": "MeanFlow-TSE",
+              "task": "TSE",
+              "dwer": 0.18181818181818182,
+              "text": "tell us said the oven the whole story and where solomon",
+              "stem": "01_MeanFlow-TSE_TSE_s1"
+            },
+            {
+              "method": "SoloSpeech",
+              "task": "TSE",
+              "dwer": 0.09090909090909091,
+              "text": "tell us said the other the whole story and where solomon",
+              "stem": "01_SoloSpeech_TSE_s1"
+            },
+            {
+              "method": "USEF-TFGridNet",
+              "task": "TSE",
+              "dwer": 0.09090909090909091,
+              "text": "tell us said the other the whole story and where solomon",
+              "stem": "01_USEF-TFGridNet_TSE_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "01_s2_clean",
+            "text": "i felt it in my bones when i woke this morning that something splendid was going to turn up"
+          },
+          "enroll": "01_s2_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "i felt it in my bones when i woke this morning that something splendid was going to turn up",
+              "stem": "01_CoReSep_TSE_s2"
+            },
+            {
+              "method": "MeanFlow-TSE",
+              "task": "TSE",
+              "dwer": 1.0,
+              "text": "tell us said the other the whole story and where solomon",
+              "stem": "01_MeanFlow-TSE_TSE_s2"
+            },
+            {
+              "method": "SoloSpeech",
+              "task": "TSE",
+              "dwer": 1.0,
+              "text": "then tell us said the other the whole story and where solomon",
+              "stem": "01_SoloSpeech_TSE_s2"
+            },
+            {
+              "method": "USEF-TFGridNet",
+              "task": "TSE",
+              "dwer": 1.0,
+              "text": "tell us said the other the whole story and where solomon",
+              "stem": "01_USEF-TFGridNet_TSE_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "mix": "8555-284449-0001_4446-2275-0041",
+      "mix_stem": "02_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "02_s1_clean",
+            "text": "then they all marched out a little way into the fields and found that the army of pinkies had already"
+          },
+          "enroll": "02_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "then they all marched out a little way into the fields and found that the army of pinkies had already",
+              "stem": "02_CoReSep_TSE_s1"
+            },
+            {
+              "method": "MeanFlow-TSE",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "then they all marched out a little way into the fields and found that the army of pinkies had already",
+              "stem": "02_MeanFlow-TSE_TSE_s1"
+            },
+            {
+              "method": "SoloSpeech",
+              "task": "TSE",
+              "dwer": 0.05,
+              "text": "then they all marched out a little way into the fields and found that the army of kinkins had already",
+              "stem": "02_SoloSpeech_TSE_s1"
+            },
+            {
+              "method": "USEF-TFGridNet",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "then they all marched out a little way into the fields and found that the army of pinkies had already",
+              "stem": "02_USEF-TFGridNet_TSE_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "02_s2_clean",
+            "text": "you see loving some one as i love you makes the whole world different"
+          },
+          "enroll": "02_s2_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "you see loving some one as i love you makes the whole world different",
+              "stem": "02_CoReSep_TSE_s2"
+            },
+            {
+              "method": "MeanFlow-TSE",
+              "task": "TSE",
+              "dwer": 1.3571428571428572,
+              "text": "then they all marched out a little way into the fields and found that the army of pinkies had already",
+              "stem": "02_MeanFlow-TSE_TSE_s2"
+            },
+            {
+              "method": "SoloSpeech",
+              "task": "TSE",
+              "dwer": 1.3571428571428572,
+              "text": "then they all marched out a little way into the fields and found that the army of kings had already",
+              "stem": "02_SoloSpeech_TSE_s2"
+            },
+            {
+              "method": "USEF-TFGridNet",
+              "task": "TSE",
+              "dwer": 1.3571428571428572,
+              "text": "then they all marched out a little way into the fields and found that the army of pinkies had already",
+              "stem": "02_USEF-TFGridNet_TSE_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "mix": "4446-2273-0004_6829-68769-0009",
+      "mix_stem": "03_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "03_s1_clean",
+            "text": "i should never have asked you if molly had been here for i remember you do not like"
+          },
+          "enroll": "03_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "i should never have asked you if molly had been here for i remember you do not like",
+              "stem": "03_CoReSep_TSE_s1"
+            },
+            {
+              "method": "MeanFlow-TSE",
+              "task": "TSE",
+              "dwer": 1.0,
+              "text": "they were received in the little office by a bare baked burglar who was the chairman",
+              "stem": "03_MeanFlow-TSE_TSE_s1"
+            },
+            {
+              "method": "SoloSpeech",
+              "task": "TSE",
+              "dwer": 1.0,
+              "text": "they were received in the little office by a man named markham who was the gypsy",
+              "stem": "03_SoloSpeech_TSE_s1"
+            },
+            {
+              "method": "USEF-TFGridNet",
+              "task": "TSE",
+              "dwer": 1.0,
+              "text": "they were received in the little office by a man of big work who was the jailer",
+              "stem": "03_USEF-TFGridNet_TSE_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "03_s2_clean",
+            "text": "they were received in the little office by a man named markham who was the jailer"
+          },
+          "enroll": "03_s2_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0625,
+              "text": "they were received in the little office by a man named margaret who was the jailer",
+              "stem": "03_CoReSep_TSE_s2"
+            },
+            {
+              "method": "MeanFlow-TSE",
+              "task": "TSE",
+              "dwer": 0.0625,
+              "text": "they were received in the little office by a man named barker who was the jailer",
+              "stem": "03_MeanFlow-TSE_TSE_s2"
+            },
+            {
+              "method": "SoloSpeech",
+              "task": "TSE",
+              "dwer": 0.125,
+              "text": "they were received in the little office by a man named markham who was the g m",
+              "stem": "03_SoloSpeech_TSE_s2"
+            },
+            {
+              "method": "USEF-TFGridNet",
+              "task": "TSE",
+              "dwer": 0.0625,
+              "text": "they were received in the little office by a man named morgan who was the jailer",
+              "stem": "03_USEF-TFGridNet_TSE_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "mix": "4446-2271-0005_6829-68769-0040",
+      "mix_stem": "04_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "04_s1_clean",
+            "text": "she saves her hand too she is at her best in the 2nd act"
+          },
+          "enroll": "04_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.07142857142857142,
+              "text": "she saves her hand too she is at her best in the 2nd ad",
+              "stem": "04_CoReSep_TSE_s1"
+            },
+            {
+              "method": "MeanFlow-TSE",
+              "task": "TSE",
+              "dwer": 1.0,
+              "text": "some girl has been in here twice to interview my men and i",
+              "stem": "04_MeanFlow-TSE_TSE_s1"
+            },
+            {
+              "method": "SoloSpeech",
+              "task": "TSE",
+              "dwer": 1.0,
+              "text": "some girl has been in here twice to interview my men and i",
+              "stem": "04_SoloSpeech_TSE_s1"
+            },
+            {
+              "method": "USEF-TFGridNet",
+              "task": "TSE",
+              "dwer": 1.0,
+              "text": "some girl has been in here twice to interview my men and i",
+              "stem": "04_USEF-TFGridNet_TSE_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "04_s2_clean",
+            "text": "some girl has been in here twice to interview my men and i"
+          },
+          "enroll": "04_s2_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "some girl has been in here twice to interview my men and i",
+              "stem": "04_CoReSep_TSE_s2"
+            },
+            {
+              "method": "MeanFlow-TSE",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "some girl has been in here twice to interview my men and i",
+              "stem": "04_MeanFlow-TSE_TSE_s2"
+            },
+            {
+              "method": "SoloSpeech",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "some girl has been in here twice to interview my men and i",
+              "stem": "04_SoloSpeech_TSE_s2"
+            },
+            {
+              "method": "USEF-TFGridNet",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "some girl has been in here twice to interview my men and i",
+              "stem": "04_USEF-TFGridNet_TSE_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "mix": "7127-75946-0022_5105-28240-0012",
+      "mix_stem": "05_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "05_s1_clean",
+            "text": "sire he said your majesty is most devoted servant approaches"
+          },
+          "enroll": "05_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "sire he said your majesty is most devoted servant approaches",
+              "stem": "05_CoReSep_TSE_s1"
+            },
+            {
+              "method": "MeanFlow-TSE",
+              "task": "TSE",
+              "dwer": 0.7,
+              "text": "never mind now interposed the captain a most devoted servant approaches",
+              "stem": "05_MeanFlow-TSE_TSE_s1"
+            },
+            {
+              "method": "SoloSpeech",
+              "task": "TSE",
+              "dwer": 1.4,
+              "text": "never mind now in your mood captain we shall talk of that by and by",
+              "stem": "05_SoloSpeech_TSE_s1"
+            },
+            {
+              "method": "USEF-TFGridNet",
+              "task": "TSE",
+              "dwer": 1.4,
+              "text": "never mind now interposed the captain we will talk of that by and by",
+              "stem": "05_USEF-TFGridNet_TSE_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "05_s2_clean",
+            "text": "never mind now interposed the captain we will talk of that by and by"
+          },
+          "enroll": "05_s2_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "never mind now interposed the captain we will talk of that by and by",
+              "stem": "05_CoReSep_TSE_s2"
+            },
+            {
+              "method": "MeanFlow-TSE",
+              "task": "TSE",
+              "dwer": 0.21428571428571427,
+              "text": "never mind now interposed the captain we have a talk 0 that by and by",
+              "stem": "05_MeanFlow-TSE_TSE_s2"
+            },
+            {
+              "method": "SoloSpeech",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "never mind now interposed the captain we will talk of that by and by",
+              "stem": "05_SoloSpeech_TSE_s2"
+            },
+            {
+              "method": "USEF-TFGridNet",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "never mind now interposed the captain we will talk of that by and by",
+              "stem": "05_USEF-TFGridNet_TSE_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "mix": "8463-287645-0009_1284-1181-0008",
+      "mix_stem": "06_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "06_s1_clean",
+            "text": "i never knew of but one man who could ever please him"
+          },
+          "enroll": "06_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "i never knew of but one man who could ever please him",
+              "stem": "06_CoReSep_TSE_s1"
+            },
+            {
+              "method": "MeanFlow-TSE",
+              "task": "TSE",
+              "dwer": 0.75,
+              "text": "i never knew her husband she continued with every reason",
+              "stem": "06_MeanFlow-TSE_TSE_s1"
+            },
+            {
+              "method": "SoloSpeech",
+              "task": "TSE",
+              "dwer": 0.9166666666666666,
+              "text": "i think that will do it warrington put out a grease",
+              "stem": "06_SoloSpeech_TSE_s1"
+            },
+            {
+              "method": "USEF-TFGridNet",
+              "task": "TSE",
+              "dwer": 0.8333333333333334,
+              "text": "i think that will do man for the other",
+              "stem": "06_USEF-TFGridNet_TSE_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "06_s2_clean",
+            "text": "i think that will do she continued for the other"
+          },
+          "enroll": "06_s2_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "i think that will do she continued for the other",
+              "stem": "06_CoReSep_TSE_s2"
+            },
+            {
+              "method": "MeanFlow-TSE",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "i think that will do she continued for the other",
+              "stem": "06_MeanFlow-TSE_TSE_s2"
+            },
+            {
+              "method": "SoloSpeech",
+              "task": "TSE",
+              "dwer": 0.3,
+              "text": "and i think that will do one can for the other",
+              "stem": "06_SoloSpeech_TSE_s2"
+            },
+            {
+              "method": "USEF-TFGridNet",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "i think that will do she continued for the other",
+              "stem": "06_USEF-TFGridNet_TSE_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "mix": "4970-29095-0037_4446-2273-0008",
+      "mix_stem": "07_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "07_s1_clean",
+            "text": "but that wise and placid woman understood the sweet rebel a great deal better than ruth understood herself"
+          },
+          "enroll": "07_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "but that wise and placid woman understood the sweet rebel a great deal better than ruth understood herself",
+              "stem": "07_CoReSep_TSE_s1"
+            },
+            {
+              "method": "MeanFlow-TSE",
+              "task": "TSE",
+              "dwer": 0.16666666666666666,
+              "text": "but that wise and placid woman understood this wheat rubble a great deal better than ruth understood herself",
+              "stem": "07_MeanFlow-TSE_TSE_s1"
+            },
+            {
+              "method": "SoloSpeech",
+              "task": "TSE",
+              "dwer": 1.1666666666666667,
+              "text": "i managed to save something every year not with helping my 3 sisters now and then and tidying poor cousin michael",
+              "stem": "07_SoloSpeech_TSE_s1"
+            },
+            {
+              "method": "USEF-TFGridNet",
+              "task": "TSE",
+              "dwer": 0.05555555555555555,
+              "text": "but that wise and placid woman understood the sweet revel a great deal better than ruth understood herself",
+              "stem": "07_USEF-TFGridNet_TSE_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "07_s2_clean",
+            "text": "i have managed to save something every year and that with helping my 3 sisters now and then and tidying poor cousin mike over"
+          },
+          "enroll": "07_s2_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.041666666666666664,
+              "text": "i have managed to save something every year and that was helping my 3 sisters now and then and tidying poor cousin mike over",
+              "stem": "07_CoReSep_TSE_s2"
+            },
+            {
+              "method": "MeanFlow-TSE",
+              "task": "TSE",
+              "dwer": 0.5833333333333334,
+              "text": "i have managed to save something every year and that was to heat rubble a great deal better than ruth understood herself",
+              "stem": "07_MeanFlow-TSE_TSE_s2"
+            },
+            {
+              "method": "SoloSpeech",
+              "task": "TSE",
+              "dwer": 0.3333333333333333,
+              "text": "i managed to save something every year naps helping the bull sisters now and then and tidying poor cousin michael",
+              "stem": "07_SoloSpeech_TSE_s2"
+            },
+            {
+              "method": "USEF-TFGridNet",
+              "task": "TSE",
+              "dwer": 0.9583333333333334,
+              "text": "but that wise and placid woman understood the sweet revel a great deal better than ruth understood herself",
+              "stem": "07_USEF-TFGridNet_TSE_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "mix": "672-122797-0021_5683-32866-0005",
+      "mix_stem": "08_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "08_s1_clean",
+            "text": "and towards christmas he was one of the 1st that was cut down"
+          },
+          "enroll": "08_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.07692307692307693,
+              "text": "towards christmas he was one of the 1st that was cut down",
+              "stem": "08_CoReSep_TSE_s1"
+            },
+            {
+              "method": "MeanFlow-TSE",
+              "task": "TSE",
+              "dwer": 0.8461538461538461,
+              "text": "and he made me talk over his shoulder",
+              "stem": "08_MeanFlow-TSE_TSE_s1"
+            },
+            {
+              "method": "SoloSpeech",
+              "task": "TSE",
+              "dwer": 1.0,
+              "text": "and he made a little dip of his cane towards brandon hall over his shoulder",
+              "stem": "08_SoloSpeech_TSE_s1"
+            },
+            {
+              "method": "USEF-TFGridNet",
+              "task": "TSE",
+              "dwer": 1.0,
+              "text": "and he made a little dip of his cane towards brandon hall over his shoulder",
+              "stem": "08_USEF-TFGridNet_TSE_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "08_s2_clean",
+            "text": "and he made a little dip of his cane towards brandon hall over his shoulder"
+          },
+          "enroll": "08_s2_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "and he made a little dip of his cane towards brandon hall over his shoulder",
+              "stem": "08_CoReSep_TSE_s2"
+            },
+            {
+              "method": "MeanFlow-TSE",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "and he made a little dip of his cane towards brandon hall over his shoulder",
+              "stem": "08_MeanFlow-TSE_TSE_s2"
+            },
+            {
+              "method": "SoloSpeech",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "and he made a little dip of his cane towards brandon hall over his shoulder",
+              "stem": "08_SoloSpeech_TSE_s2"
+            },
+            {
+              "method": "USEF-TFGridNet",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "and he made a little dip of his cane towards brandon hall over his shoulder",
+              "stem": "08_USEF-TFGridNet_TSE_s2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

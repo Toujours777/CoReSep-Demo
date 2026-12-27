@@ -1,0 +1,669 @@
+{
+  "group": "SS",
+  "samples": [
+    {
+      "rank": 1,
+      "mix": "4970-29093-0018_1221-135766-0002",
+      "mix_stem": "01_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "01_s1_clean",
+            "text": "the 2 young men who were by this time full of the adventure went down"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "the 2 young men who were by this time full of the adventure went down",
+              "stem": "01_CoReSep_SS_s1"
+            },
+            {
+              "method": "TF-GridNet",
+              "task": "SS",
+              "dwer": 0.26666666666666666,
+              "text": "the 2 young men as to by this time the adventure went down",
+              "stem": "01_TF-GridNet_SS_s1"
+            },
+            {
+              "method": "SepFormer",
+              "task": "SS",
+              "dwer": 0.5333333333333333,
+              "text": "yet these young men detested by this time less full of hope than apprehension went down",
+              "stem": "01_SepFormer_SS_s1"
+            },
+            {
+              "method": "MossFormer2",
+              "task": "SS",
+              "dwer": 0.3333333333333333,
+              "text": "the 2 young men were by this time full of interest and apprehension",
+              "stem": "01_MossFormer2_SS_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "01_s2_clean",
+            "text": "yet these thoughts affected hester prynne less with hope than apprehension"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "yet these thoughts affected hester prynne less with hope than apprehension",
+              "stem": "01_CoReSep_SS_s2"
+            },
+            {
+              "method": "TF-GridNet",
+              "task": "SS",
+              "dwer": 0.2727272727272727,
+              "text": "yet these thoughts affected hester price less full of hope than apprehension",
+              "stem": "01_TF-GridNet_SS_s2"
+            },
+            {
+              "method": "SepFormer",
+              "task": "SS",
+              "dwer": 0.6363636363636364,
+              "text": "yet these thoughts affected hester prynne is high soul with the adventure and apprehension down",
+              "stem": "01_SepFormer_SS_s2"
+            },
+            {
+              "method": "MossFormer2",
+              "task": "SS",
+              "dwer": 0.2727272727272727,
+              "text": "yet these thoughts affected hester prynne less with hope than she went down",
+              "stem": "01_MossFormer2_SS_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "mix": "5105-28241-0005_672-122797-0051",
+      "mix_stem": "02_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "02_s1_clean",
+            "text": "for a few miles she followed the line hitherto presumably occupied by the"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "for a few miles she followed the line hitherto presumably occupied by the",
+              "stem": "02_CoReSep_SS_s1"
+            },
+            {
+              "method": "TF-GridNet",
+              "task": "SS",
+              "dwer": 0.3076923076923077,
+              "text": "i am by she followed the line hitherto presumably occupied by the",
+              "stem": "02_TF-GridNet_SS_s1"
+            },
+            {
+              "method": "SepFormer",
+              "task": "SS",
+              "dwer": 0.23076923076923078,
+              "text": "for a few miles she followed the line in the hills presumably occupied by the",
+              "stem": "02_SepFormer_SS_s1"
+            },
+            {
+              "method": "MossFormer2",
+              "task": "SS",
+              "dwer": 0.38461538461538464,
+              "text": "for a few miles she followed the line hitherto preserved said the fir tree by the",
+              "stem": "02_MossFormer2_SS_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "02_s2_clean",
+            "text": "i am by no means old said the fir tree"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "i am by no means old said the fir tree",
+              "stem": "02_CoReSep_SS_s2"
+            },
+            {
+              "method": "TF-GridNet",
+              "task": "SS",
+              "dwer": 1.0,
+              "text": "for a few miles it followed the line of old said the 3rd tree",
+              "stem": "02_TF-GridNet_SS_s2"
+            },
+            {
+              "method": "SepFormer",
+              "task": "SS",
+              "dwer": 0.2,
+              "text": "i am by no means old said the archdeacon",
+              "stem": "02_SepFormer_SS_s2"
+            },
+            {
+              "method": "MossFormer2",
+              "task": "SS",
+              "dwer": 0.4,
+              "text": "i am by no means old nobly occupied",
+              "stem": "02_MossFormer2_SS_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "mix": "4446-2275-0026_1580-141084-0048",
+      "mix_stem": "03_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "03_s1_clean",
+            "text": "she closed her eyes and took a deep breath as if to draw in again the fragrance of those days"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "she closed her eyes and took a deep breath as if to draw in again the fragrance of those days",
+              "stem": "03_CoReSep_SS_s1"
+            },
+            {
+              "method": "TF-GridNet",
+              "task": "SS",
+              "dwer": 0.25,
+              "text": "she closed her eyes to what i have said as if to draw in again the fragrance of those days",
+              "stem": "03_TF-GridNet_SS_s1"
+            },
+            {
+              "method": "SepFormer",
+              "task": "SS",
+              "dwer": 0.6,
+              "text": "she closed her eyes from what i have read do not draw you again as read this of those days",
+              "stem": "03_SepFormer_SS_s1"
+            },
+            {
+              "method": "MossFormer2",
+              "task": "SS",
+              "dwer": 0.55,
+              "text": "will she clear to you from what depth of bread is it to draw in again the fragrance of those days",
+              "stem": "03_MossFormer2_SS_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "03_s2_clean",
+            "text": "it will be clear to you from what i have said that only you could have let this young man out"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "it will be clear to you from what i have said that only you could have let this young man out",
+              "stem": "03_CoReSep_SS_s2"
+            },
+            {
+              "method": "TF-GridNet",
+              "task": "SS",
+              "dwer": 0.14285714285714285,
+              "text": "is it clear to you from what i have said that only you could have let this young man out",
+              "stem": "03_TF-GridNet_SS_s2"
+            },
+            {
+              "method": "SepFormer",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "it will be clear to you from what i have said that only you could have let this young man out",
+              "stem": "03_SepFormer_SS_s2"
+            },
+            {
+              "method": "MossFormer2",
+              "task": "SS",
+              "dwer": 0.3333333333333333,
+              "text": "closed her eyes from what i have said is that only you could have let this young man out",
+              "stem": "03_MossFormer2_SS_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "mix": "7021-79740-0007_260-123286-0029",
+      "mix_stem": "04_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "04_s1_clean",
+            "text": "then turning to jane she asked in a somewhat altered tone"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "then turning to jane she asked in a somewhat altered tone",
+              "stem": "04_CoReSep_SS_s1"
+            },
+            {
+              "method": "TF-GridNet",
+              "task": "SS",
+              "dwer": 0.5454545454545454,
+              "text": "the visitor turns the tattoo she asks in a somewhat altered tone",
+              "stem": "04_TF-GridNet_SS_s1"
+            },
+            {
+              "method": "SepFormer",
+              "task": "SS",
+              "dwer": 0.9090909090909091,
+              "text": "the 2 turns and tact each other she asks in a solitary tone",
+              "stem": "04_SepFormer_SS_s1"
+            },
+            {
+              "method": "MossFormer2",
+              "task": "SS",
+              "dwer": 0.36363636363636365,
+              "text": "then turning to the major she asked in a soliciting tone",
+              "stem": "04_MossFormer2_SS_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "04_s2_clean",
+            "text": "those huge creatures attacked each other with the greatest animosity"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "those huge creatures attacked each other with the greatest animosity",
+              "stem": "04_CoReSep_SS_s2"
+            },
+            {
+              "method": "TF-GridNet",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "those huge creatures attacked each other with the greatest animosity",
+              "stem": "04_TF-GridNet_SS_s2"
+            },
+            {
+              "method": "SepFormer",
+              "task": "SS",
+              "dwer": 0.3,
+              "text": "those huge creatures attacked each other with the greatest animus altered tone",
+              "stem": "04_SepFormer_SS_s2"
+            },
+            {
+              "method": "MossFormer2",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "those huge creatures attacked each other with the greatest animosity",
+              "stem": "04_MossFormer2_SS_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "mix": "4992-41806-0014_1580-141083-0004",
+      "mix_stem": "05_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "05_s1_clean",
+            "text": "thinks i to myself i never seen anything osh papa could not mend"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.07692307692307693,
+              "text": "thinks i to myself i never seen anything osh popple could not mend",
+              "stem": "05_CoReSep_SS_s1"
+            },
+            {
+              "method": "TF-GridNet",
+              "task": "SS",
+              "dwer": 0.46153846153846156,
+              "text": "thinks i to myself i never seen anything os talk of good and men",
+              "stem": "05_TF-GridNet_SS_s1"
+            },
+            {
+              "method": "SepFormer",
+              "task": "SS",
+              "dwer": 0.46153846153846156,
+              "text": "thinks i to myself i never seen anything och soft on good n men",
+              "stem": "05_SepFormer_SS_s1"
+            },
+            {
+              "method": "MossFormer2",
+              "task": "SS",
+              "dwer": 0.5384615384615384,
+              "text": "thinks i to myself i never seen anything i se call em good n men",
+              "stem": "05_MossFormer2_SS_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "05_s2_clean",
+            "text": "i had to read it over carefully as the text must be absolutely correct"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "i had to read it over carefully as the text must be absolutely correct",
+              "stem": "05_CoReSep_SS_s2"
+            },
+            {
+              "method": "TF-GridNet",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "i had to read it over carefully as the text must be absolutely correct",
+              "stem": "05_TF-GridNet_SS_s2"
+            },
+            {
+              "method": "SepFormer",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "i had to read it over carefully as the text must be absolutely correct",
+              "stem": "05_SepFormer_SS_s2"
+            },
+            {
+              "method": "MossFormer2",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "i had to read it over carefully as the text must be absolutely correct",
+              "stem": "05_MossFormer2_SS_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "mix": "8455-210777-0042_4077-13754-0014",
+      "mix_stem": "06_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "06_s1_clean",
+            "text": "you hear what sir ferdinando browne has said replied captain battleaxe"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.09090909090909091,
+              "text": "you hear what sir ferdinando browne has said replied captain ballast",
+              "stem": "06_CoReSep_SS_s1"
+            },
+            {
+              "method": "TF-GridNet",
+              "task": "SS",
+              "dwer": 0.7272727272727273,
+              "text": "and hear what sir ferdinand is round to 7",
+              "stem": "06_TF-GridNet_SS_s1"
+            },
+            {
+              "method": "SepFormer",
+              "task": "SS",
+              "dwer": 0.45454545454545453,
+              "text": "you hear what sir ferdinand 0 brien has said replied father",
+              "stem": "06_SepFormer_SS_s1"
+            },
+            {
+              "method": "MossFormer2",
+              "task": "SS",
+              "dwer": 0.36363636363636365,
+              "text": "you hear what sir ferdinando browne has said replied jack presenting in case",
+              "stem": "06_MossFormer2_SS_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "06_s2_clean",
+            "text": "the people contested these measures one by one in the courts presenting in case"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "the people contested these measures one by one in the courts presenting in case",
+              "stem": "06_CoReSep_SS_s2"
+            },
+            {
+              "method": "TF-GridNet",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "the people contested these measures one by one in the courts presenting in case",
+              "stem": "06_TF-GridNet_SS_s2"
+            },
+            {
+              "method": "SepFormer",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "the people contested these measures one by one in the courts presenting in case",
+              "stem": "06_SepFormer_SS_s2"
+            },
+            {
+              "method": "MossFormer2",
+              "task": "SS",
+              "dwer": 0.21428571428571427,
+              "text": "the people contested these measures one by one in the courts",
+              "stem": "06_MossFormer2_SS_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "mix": "1580-141083-0030_1995-1837-0014",
+      "mix_stem": "07_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "07_s1_clean",
+            "text": "mister solmes was somewhat overwhelmed by this flood of information"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "mister solmes was somewhat overwhelmed by this flood of information",
+              "stem": "07_CoReSep_SS_s1"
+            },
+            {
+              "method": "TF-GridNet",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "mister solmes was somewhat overwhelmed by this flood of information",
+              "stem": "07_TF-GridNet_SS_s1"
+            },
+            {
+              "method": "SepFormer",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "mister solmes was somewhat overwhelmed by this flood of information",
+              "stem": "07_SepFormer_SS_s1"
+            },
+            {
+              "method": "MossFormer2",
+              "task": "SS",
+              "dwer": 0.5,
+              "text": "mister solmes was somewhat overwhelmed then turned and rushed upon",
+              "stem": "07_MossFormer2_SS_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "07_s2_clean",
+            "text": "he stood a moment bewildered then turned and rushed upon the"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "he stood a moment bewildered then turned and rushed upon the",
+              "stem": "07_CoReSep_SS_s2"
+            },
+            {
+              "method": "TF-GridNet",
+              "task": "SS",
+              "dwer": 0.2727272727272727,
+              "text": "he stood a moment in wonder then turned and rushed upon the eye",
+              "stem": "07_TF-GridNet_SS_s2"
+            },
+            {
+              "method": "SepFormer",
+              "task": "SS",
+              "dwer": 0.8181818181818182,
+              "text": "but instead of moments he whimpered then turned and brushed his hand",
+              "stem": "07_SepFormer_SS_s2"
+            },
+            {
+              "method": "MossFormer2",
+              "task": "SS",
+              "dwer": 0.5454545454545454,
+              "text": "he stood a moment bewildered whelmed by this flood of information",
+              "stem": "07_MossFormer2_SS_s2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "mix": "61-70968-0056_7176-92135-0025",
+      "mix_stem": "08_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "08_s1_clean",
+            "text": "the wine did certainly bring back the color to the squire is cheeks"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "the wine did certainly bring back the color to the squire is cheeks",
+              "stem": "08_CoReSep_SS_s1"
+            },
+            {
+              "method": "TF-GridNet",
+              "task": "SS",
+              "dwer": 0.38461538461538464,
+              "text": "and his toilette did certainly bring back that pallor to the squire is cheeks",
+              "stem": "08_TF-GridNet_SS_s1"
+            },
+            {
+              "method": "SepFormer",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "the wine did certainly bring back the color to the squire is cheeks",
+              "stem": "08_SepFormer_SS_s1"
+            },
+            {
+              "method": "MossFormer2",
+              "task": "SS",
+              "dwer": 0.6153846153846154,
+              "text": "the wine did certainly bring back that happened to his wine with a good character",
+              "stem": "08_MossFormer2_SS_s1"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "08_s2_clean",
+            "text": "it is to let hamlet if that happened to be the name of your character"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "it is to let hamlet if that happened to be the name of your character",
+              "stem": "08_CoReSep_SS_s2"
+            },
+            {
+              "method": "TF-GridNet",
+              "task": "SS",
+              "dwer": 0.7333333333333333,
+              "text": "it is the wine to certainly bring back power to the squire is character",
+              "stem": "08_TF-GridNet_SS_s2"
+            },
+            {
+              "method": "SepFormer",
+              "task": "SS",
+              "dwer": 0.26666666666666666,
+              "text": "it is to let hamlet if that happened to be an inordinate character",
+              "stem": "08_SepFormer_SS_s2"
+            },
+            {
+              "method": "MossFormer2",
+              "task": "SS",
+              "dwer": 0.6,
+              "text": "and is to let hamlet if it adds color to the squire is cheeks",
+              "stem": "08_MossFormer2_SS_s2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

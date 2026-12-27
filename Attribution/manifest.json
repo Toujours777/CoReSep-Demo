@@ -1,0 +1,536 @@
+{
+  "group": "Attribution",
+  "samples": [
+    {
+      "rank": 1,
+      "mix": "3575-170457-0007_7127-75946-0002",
+      "mix_stem": "01_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "01_s1_clean",
+            "text": "he spoke french perfectly i have been told when need was but delighted usually in talking the broadest yorkshire"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "he spoke french perfectly i have been told when need was but delighted usually in talking the broadest yorkshire",
+              "stem": "01_CoReSep_SS_s1",
+              "labels": "TTTTTTTTTTTTTTTTTTT"
+            },
+            {
+              "method": "MossFormer2",
+              "task": "SS",
+              "dwer": 0.5789473684210527,
+              "text": "let him come in then said the king and as if need was but delighted usually in talking the broadest yorkshire",
+              "stem": "01_MossFormer2_SS_s1",
+              "labels": "IIIIIIIIIIITTTTTTTTTT"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "01_s2_clean",
+            "text": "let him come in then said the king and as if colbert had been listening at the door for the purpose of keeping himself au courant with the"
+          },
+          "enroll": null,
+          "outputs": []
+        }
+      ],
+      "attribution": {
+        "category": "swap",
+        "task": "SS",
+        "condition": "clean",
+        "target": "s1",
+        "interferer": "s2",
+        "error_method": "MossFormer2",
+        "error_words": [
+          "let him come in then said the king and as if"
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "mix": "7127-75947-0018_3575-170457-0035",
+      "mix_stem": "02_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "02_s1_clean",
+            "text": "i have been here this quarter of an hour replied la valliere"
+          },
+          "enroll": null,
+          "outputs": []
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "02_s2_clean",
+            "text": "i wish it would recur again but it will take 2 or 3 interviews before the"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "i wish it would recur again but it will take 2 or 3 interviews before the",
+              "stem": "02_CoReSep_SS_s2",
+              "labels": "TTTTTTTTTTTTTTTT"
+            },
+            {
+              "method": "MossFormer2",
+              "task": "SS",
+              "dwer": 0.625,
+              "text": "i wish it would recur again quarter of an hour replied la valliere",
+              "stem": "02_MossFormer2_SS_s2",
+              "labels": "TTTTTTIIIIIII"
+            }
+          ]
+        }
+      ],
+      "attribution": {
+        "category": "swap",
+        "task": "SS",
+        "condition": "both",
+        "target": "s2",
+        "interferer": "s1",
+        "error_method": "MossFormer2",
+        "error_words": [
+          "quarter of an hour replied la valliere"
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "mix": "908-157963-0011_8230-279154-0024",
+      "mix_stem": "03_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "03_s1_clean",
+            "text": "which thou dost scatter on every little blade of grass that springs revives the milk"
+          },
+          "enroll": "03_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "which thou dost scatter on every little blade of grass that springs revives the milk",
+              "stem": "03_CoReSep_TSE_s1",
+              "labels": "TTTTTTTTTTTTTTT"
+            },
+            {
+              "method": "MeanFlow-TSE",
+              "task": "TSE",
+              "dwer": 0.4666666666666667,
+              "text": "the 1st of our vague but in blade of grass that springs revives the milk",
+              "stem": "03_MeanFlow-TSE_TSE_s1",
+              "labels": "IIIIIIOTTTTTTTT"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "03_s2_clean",
+            "text": "the 1st of our vague but indubitable data is that there is knowledge of the past"
+          },
+          "enroll": null,
+          "outputs": []
+        }
+      ],
+      "attribution": {
+        "category": "swap",
+        "task": "TSE",
+        "condition": "clean",
+        "target": "s1",
+        "interferer": "s2",
+        "error_method": "MeanFlow-TSE",
+        "error_words": [
+          "the 1st of our vague but"
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "mix": "8463-287645-0011_1284-1181-0010",
+      "mix_stem": "04_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "04_s1_clean",
+            "text": "she was a large homely woman they were common white people with no reputation in the community"
+          },
+          "enroll": "04_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "she was a large homely woman they were common white people with no reputation in the community",
+              "stem": "04_CoReSep_TSE_s1",
+              "labels": "TTTTTTTTTTTTTTTTT"
+            },
+            {
+              "method": "SoloSpeech",
+              "task": "TSE",
+              "dwer": 1.0588235294117647,
+              "text": "she was a handsome old burly woman leaving in the bottom of a big kettle a few grains of fine white powder",
+              "stem": "04_SoloSpeech_TSE_s1",
+              "labels": "TTTOOOTIIIIIOOIIIIIIII"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "04_s2_clean",
+            "text": "their contents had all boiled away leaving in the bottom of each kettle a few grains of fine white powder"
+          },
+          "enroll": null,
+          "outputs": []
+        }
+      ],
+      "attribution": {
+        "category": "swap",
+        "task": "TSE",
+        "condition": "clean",
+        "target": "s1",
+        "interferer": "s2",
+        "error_method": "SoloSpeech",
+        "error_words": [
+          "leaving in the bottom of",
+          "kettle a few grains of fine white powder"
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "mix": "672-122797-0003_1284-1180-0024",
+      "mix_stem": "05_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "05_s1_clean",
+            "text": "but this was what the tree could not bear to hear"
+          },
+          "enroll": "05_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "but this was what the tree could not bear to hear",
+              "stem": "05_CoReSep_TSE_s1",
+              "labels": "TTTTTTTTTTT"
+            },
+            {
+              "method": "MeanFlow-TSE",
+              "task": "TSE",
+              "dwer": 0.5454545454545454,
+              "text": "but this was what the tree could said the woman in sympathetic tones",
+              "stem": "05_MeanFlow-TSE_TSE_s1",
+              "labels": "TTTTTTTIIIIII"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "05_s2_clean",
+            "text": "that is one reason you are ojo the unlucky said the woman in sympathetic tones"
+          },
+          "enroll": null,
+          "outputs": []
+        }
+      ],
+      "attribution": {
+        "category": "swap",
+        "task": "TSE",
+        "condition": "both",
+        "target": "s1",
+        "interferer": "s2",
+        "error_method": "MeanFlow-TSE",
+        "error_words": [
+          "said the woman in sympathetic tones"
+        ]
+      }
+    },
+    {
+      "rank": 6,
+      "mix": "5105-28241-0005_672-122797-0051",
+      "mix_stem": "06_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "06_s1_clean",
+            "text": "for a few miles she followed the line hitherto presumably occupied by the"
+          },
+          "enroll": null,
+          "outputs": []
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "06_s2_clean",
+            "text": "i am by no means old said the fir tree"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "i am by no means old said the fir tree",
+              "stem": "06_CoReSep_SS_s2",
+              "labels": "TTTTTTTTTT"
+            },
+            {
+              "method": "TF-GridNet",
+              "task": "SS",
+              "dwer": 0.3,
+              "text": "i am by no means old said the occupied by the",
+              "stem": "06_TF-GridNet_SS_s2",
+              "labels": "TTTTTTTTIII"
+            }
+          ]
+        }
+      ],
+      "attribution": {
+        "category": "leakage",
+        "task": "SS",
+        "condition": "clean",
+        "target": "s2",
+        "interferer": "s1",
+        "error_method": "TF-GridNet",
+        "error_words": [
+          "occupied by the"
+        ]
+      }
+    },
+    {
+      "rank": 7,
+      "mix": "1284-1180-0015_6829-68771-0023",
+      "mix_stem": "07_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "07_s1_clean",
+            "text": "we are traveling replied ojo and we stopped at your house just to rest and refresh ourselves"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.058823529411764705,
+              "text": "we are traveling replied ojo and we stop at your house just to rest and refresh ourselves",
+              "stem": "07_CoReSep_SS_s1",
+              "labels": "TTTTTTTOTTTTTTTTT"
+            },
+            {
+              "method": "TF-GridNet",
+              "task": "SS",
+              "dwer": 0.29411764705882354,
+              "text": "we are traveling an educated person said i and we stopped at your house just to rest and refresh ourselves",
+              "stem": "07_TF-GridNet_SS_s1",
+              "labels": "TTTIIIIOTTTTTTTTTTTT"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "07_s2_clean",
+            "text": "you speak like an educated person said beth wonderingly where is your home"
+          },
+          "enroll": null,
+          "outputs": []
+        }
+      ],
+      "attribution": {
+        "category": "leakage",
+        "task": "SS",
+        "condition": "both",
+        "target": "s1",
+        "interferer": "s2",
+        "error_method": "TF-GridNet",
+        "error_words": [
+          "an educated person said"
+        ]
+      }
+    },
+    {
+      "rank": 8,
+      "mix": "4446-2275-0028_3570-5696-0009",
+      "mix_stem": "08_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "08_s1_clean",
+            "text": "yes yes she hurried pulling her hand gently away from him"
+          },
+          "enroll": "08_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.09090909090909091,
+              "text": "yes yes she hurried pulling her head gently away from him",
+              "stem": "08_CoReSep_TSE_s1",
+              "labels": "TTTTTTOTTTT"
+            },
+            {
+              "method": "MeanFlow-TSE",
+              "task": "TSE",
+              "dwer": 0.2727272727272727,
+              "text": "yes yes she hurried pulling her hand gently away from the head of",
+              "stem": "08_MeanFlow-TSE_TSE_s1",
+              "labels": "TTTTTTTTTTIII"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "08_s2_clean",
+            "text": "in strict accuracy nothing should be included under the head of"
+          },
+          "enroll": null,
+          "outputs": []
+        }
+      ],
+      "attribution": {
+        "category": "leakage",
+        "task": "TSE",
+        "condition": "clean",
+        "target": "s1",
+        "interferer": "s2",
+        "error_method": "MeanFlow-TSE",
+        "error_words": [
+          "the head of"
+        ]
+      }
+    },
+    {
+      "rank": 9,
+      "mix": "4446-2275-0026_1580-141084-0048",
+      "mix_stem": "09_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "09_s1_clean",
+            "text": "she closed her eyes and took a deep breath as if to draw in again the fragrance of those days"
+          },
+          "enroll": null,
+          "outputs": []
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "09_s2_clean",
+            "text": "it will be clear to you from what i have said that only you could have let this young man out"
+          },
+          "enroll": null,
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "SS",
+              "dwer": 0.0,
+              "text": "it will be clear to you from what i have said that only you could have let this young man out",
+              "stem": "09_CoReSep_SS_s2",
+              "labels": "TTTTTTTTTTTTTTTTTTTTT"
+            },
+            {
+              "method": "TF-GridNet",
+              "task": "SS",
+              "dwer": 0.14285714285714285,
+              "text": "clear to you from what i have said that only you could have let this young man out",
+              "stem": "09_TF-GridNet_SS_s2",
+              "labels": "TTTTTTTTTTTTTTTTTT"
+            }
+          ]
+        }
+      ],
+      "attribution": {
+        "category": "omission",
+        "task": "SS",
+        "condition": "clean",
+        "target": "s2",
+        "interferer": "s1",
+        "error_method": "TF-GridNet",
+        "error_words": [
+          "it will be"
+        ]
+      }
+    },
+    {
+      "rank": 10,
+      "mix": "8463-294828-0006_8230-279154-0026",
+      "mix_stem": "10_mix",
+      "speakers": [
+        {
+          "spk": "s1",
+          "clean": {
+            "stem": "10_s1_clean",
+            "text": "from rubbing shoulders with scientists in our little universe by the botanical gardens the boy had come to know a thing or 2"
+          },
+          "enroll": "10_s1_enroll",
+          "outputs": [
+            {
+              "method": "CoReSep",
+              "task": "TSE",
+              "dwer": 0.0,
+              "text": "from rubbing shoulders with scientists in our little universe by the botanical gardens the boy had come to know a thing or 2",
+              "stem": "10_CoReSep_TSE_s1",
+              "labels": "TTTTTTTTTTTTTTTTTTTTTTT"
+            },
+            {
+              "method": "MeanFlow-TSE",
+              "task": "TSE",
+              "dwer": 0.21739130434782608,
+              "text": "from rubbing shoulders with scientists in our little universe by the botanical gardens the boy had come to",
+              "stem": "10_MeanFlow-TSE_TSE_s1",
+              "labels": "TTTTTTTTTTTTTTTTTT"
+            }
+          ]
+        },
+        {
+          "spk": "s2",
+          "clean": {
+            "stem": "10_s2_clean",
+            "text": "this distinction is vital to the understanding of memory but it is not so easy to carry out in practice"
+          },
+          "enroll": null,
+          "outputs": []
+        }
+      ],
+      "attribution": {
+        "category": "omission",
+        "task": "TSE",
+        "condition": "both",
+        "target": "s1",
+        "interferer": "s2",
+        "error_method": "MeanFlow-TSE",
+        "error_words": [
+          "know a thing or 2"
+        ]
+      }
+    }
+  ]
+}
